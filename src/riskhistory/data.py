@@ -18,9 +18,9 @@ DATASET_RUNS = {
 }
 
 DATASET_LABELS = {
-    "equalIndifference": "EqualIndifference",
-    "equalRange": "EqualRange",
-    "sheng2020": "Sheng2020",
+    "equalIndifference": "Equal Indifference 1",
+    "equalRange": "Equal Range 1",
+    "sheng2020": "Equal Range 2",
 }
 
 DATASET_CURRENCY = {
